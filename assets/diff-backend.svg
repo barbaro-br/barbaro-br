@@ -48,7 +48,7 @@
     <g class="row r4">
       <rect x="1" y="128" width="838" height="28" fill="#238636" opacity="0.14"/>
       <text x="62" y="147" class="num">2</text>
-      <text x="92" y="147" class="add">+</text><text x="110" y="147" class="add">dev que já colocou sistema real em produção (não é clone de tutorial)</text>
+      <text x="92" y="147" class="add">+</text><text x="110" y="147" class="add">dev que projeta, blinda e opera 3 produtos SaaS reais em produção</text>
     </g>
     <g class="row r5">
       <rect x="1" y="156" width="838" height="28" fill="#238636" opacity="0.14"/>
@@ -58,7 +58,7 @@
     <g class="row r6">
       <rect x="1" y="184" width="838" height="28" fill="#238636" opacity="0.14"/>
       <text x="62" y="203" class="num">4</text>
-      <text x="92" y="203" class="add">+</text><text x="110" y="203" class="add">migrations escritas à mão, constraint por constraint (Flyway, 11 tabelas)</text>
+      <text x="92" y="203" class="add">+</text><text x="110" y="203" class="add">migrations escritas à mão, constraint por constraint (Flyway, 110+ migrations)</text>
     </g>
     <g class="row r7">
       <rect x="1" y="212" width="838" height="28" fill="#238636" opacity="0.14"/>

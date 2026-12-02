@@ -21,10 +21,10 @@
   <line x1="1" y1="44" x2="839" y2="44" stroke="#30363d" stroke-width="1"/>
 
   <g class="item k1">
-    <text x="28" y="76"><tspan class="ok">✓</tspan>  <tspan class="name">build</tspan> <tspan class="dim">— Java 21→25 · Spring Boot 4 · PostgreSQL · Docker · Maven</tspan></text>
+    <text x="28" y="76"><tspan class="ok">✓</tspan>  <tspan class="name">build</tspan> <tspan class="dim">— Java 21→25 · Spring Boot 4 · Go · PostgreSQL 18 · Angular · Docker</tspan></text>
   </g>
   <g class="item k2">
-    <text x="28" y="110"><tspan class="ok">✓</tspan>  <tspan class="name">integração-com-produção</tspan> <tspan class="dim">— sistema real pra cliente real · demo e walkthrough sob pedido</tspan></text>
+    <text x="28" y="110"><tspan class="ok">✓</tspan>  <tspan class="name">integração-com-produção</tspan> <tspan class="dim">— Supermeta, RepassaZap &amp; SimpleCote ativos · barbaro-br.github.io</tspan></text>
   </g>
   <g class="item k3">
     <text x="28" y="144"><tspan class="ok">✓</tspan>  <tspan class="name">formação</tspan> <tspan class="dim">— Engenharia de Software · Montalvânia, MG — Brasil</tspan></text>

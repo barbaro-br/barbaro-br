@@ -43,8 +43,8 @@
   <line x1="1" y1="116" x2="839" y2="116" stroke="#30363d" stroke-width="1"/>
 
   <!-- checks -->
-  <text x="28" y="148" class="line d3"><tspan class="ok">✓</tspan>  <tspan fill="#e6edf3" font-weight="600">build</tspan> <tspan class="dim">— Java · Spring Boot · PostgreSQL — passou</tspan></text>
-  <text x="28" y="178" class="line d4"><tspan class="ok">✓</tspan>  <tspan fill="#e6edf3" font-weight="600">produção</tspan> <tspan class="dim">— sistema real rodando para cliente real — passou</tspan></text>
+  <text x="28" y="148" class="line d3"><tspan class="ok">✓</tspan>  <tspan fill="#e6edf3" font-weight="600">build</tspan> <tspan class="dim">— Java 25 · Spring Boot 4 · Go · PostgreSQL 18 — passou</tspan></text>
+  <text x="28" y="178" class="line d4"><tspan class="ok">✓</tspan>  <tspan fill="#e6edf3" font-weight="600">produção</tspan> <tspan class="dim">— Supermeta, RepassaZap &amp; SimpleCote ativos todo dia — passou</tspan></text>
   <text x="28" y="208" class="line d5"><tspan class="warn pulse">●</tspan>  <tspan fill="#e6edf3" font-weight="600">review</tspan> <tspan class="dim">— aguardando um revisor... esse é você 👀</tspan></text>
 
   <!-- merge hint -->
